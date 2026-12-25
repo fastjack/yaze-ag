@@ -109,6 +109,30 @@ system, so those of a Linux build can be used as well. The warning above about
 MinGW programs have been tested under Wine only (64-bit); their 32-bit versions
 have been built but not run.
 
+## Performance
+
+The submit file `testexal` on drive C: runs the Z80 instruction exerciser
+`exz80all` and shows the time it took. Results on an Intel Core i9-9980HK with
+Windows 11, median of three runs, one at a time:
+
+| Build                                | Time   | Like a Z80 with |
+|--------------------------------------|--------|-----------------|
+| MinGW-w64 (GCC 14), 32-bit           | 13.0 s | 4.1 GHz         |
+| MinGW-w64 (GCC 14), 64-bit           | 13.3 s | 4.0 GHz         |
+| Visual Studio 2026 (`cl` 19.52), x64 | 17.5 s | 3.0 GHz         |
+
+All instruction tests passed with every build. The same build varied by up to
+9 % between runs, so the two MinGW builds are equally fast.
+
+The Visual Studio build is slower because of the code `cl` generates for
+`simz80.c`. With `simz80.c` compiled by GCC and everything else by `cl` it is as
+fast as the MinGW build.
+
+Clang (`clang-cl` 22.1 from Visual Studio, `nmake /f Makefile.win CC=clang-cl`)
+is no improvement. In separate measurements, with three emulators running at the
+same time, it took about 21 s, and 17 to 19 s with the additional compiler flag
+`/clang:-falign-functions=32` for `simz80.c`. `cl` took about 18 s there.
+
 ## Running
 
 Use Windows Terminal, cmd or PowerShell. Building tools are not needed for this.
