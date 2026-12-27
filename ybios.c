@@ -1894,7 +1894,12 @@ wboot:
         PutBYTE(0, 0xc3);		/* ram[0] = 0xc3; */
         PutBYTE(1, 0x03);		/* ram[1] = 0x03; */
         PutBYTE(2, hreg(bios_base));	/* ram[2] = hreg(bios_base);  */
-        PutBYTE(3, 0x95);		/* standart I/O-Byte */
+        /* The I/O-Byte is NOT set here: this function is called at every
+         * warm boot, so a value set by a program would be lost after each
+         * program exit. The BIOS sets the I/O-Byte to 95H in bank 1 only
+         * once at cold boot (see WBOOT5 in BIOSKRNL.Z80).
+         */
+        /* PutBYTE(3, 0x95);		\* standart I/O-Byte */
         PutBYTE(5, 0xc3);		/* ram[5] = 0xc3;   */
         /* PutBYTE(6, 0x06);		\* ram[6] = 0x06;  */
         /* PutBYTE(7, hreg(bdos_base));	\* ram[7] = hreg(bdos_base); */

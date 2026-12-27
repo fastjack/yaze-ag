@@ -154,7 +154,7 @@
 
 - VERWORFEN Kommentar in die erste 128 Byte einer Disk file mit einbauen.
 
-- I/O-Byte nur einmal beim BOOT setzen nicht bei jedem Warmboot.
+- DONE! I/O-Byte nur einmal beim BOOT setzen nicht bei jedem Warmboot.
 - I/O-Byte aus bank 1 holen bei cpm3
 
 - character devices
