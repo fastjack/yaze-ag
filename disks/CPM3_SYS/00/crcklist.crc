@@ -27,7 +27,7 @@
 --> FILE:  MAC     .COM		CRC = 8E 10
 --> FILE:  MERA    .COM		CRC = F2 ED
 --> FILE:  MMUPRINT.COM		CRC = C3 B3
---> FILE:  MOUNT   .COM		CRC = EF BC
+--> FILE:  MOUNT   .COM		CRC = EE 31
 --> FILE:  PATCH   .COM		CRC = 7A 53
 --> FILE:  PAUSE   .COM		CRC = E0 6B
 --> FILE:  PIP     .COM		CRC = 64 5E
@@ -56,7 +56,7 @@
 --> FILE:  HEXCOM  .CPM		CRC = AE 3C
 --> FILE:  HIST    .UTL		CRC = F8 70
 --> FILE:  MODEBAUD.LIB		CRC = 66 AD
---> FILE:  MOUNT   .Z80		CRC = C5 F6
+--> FILE:  MOUNT   .Z80		CRC = FC BF
 --> FILE:  RESBDOS3.SPR		CRC = 4B 3E
 --> FILE:  SCB     .ASM		CRC = 1D 69
 --> FILE:  SYS     .Z80		CRC = F6 D6

@@ -42,7 +42,7 @@
 --> FILE:  MLOAD   .COM		CRC = AD 31
 --> FILE:  MMUPRINT.COM		CRC = C3 B3
 --> FILE:  MODIFY  .COM		CRC = B3 2D
---> FILE:  MOUNT   .COM		CRC = EF BC
+--> FILE:  MOUNT   .COM		CRC = EE 31
 --> FILE:  MOVE-IT .COM		CRC = F3 3E
 --> FILE:  NSWP    .COM		CRC = 93 8F
 --> FILE:  PAUSE   .COM		CRC = E4 2C
@@ -101,7 +101,7 @@
 --> FILE:  LU      .C  		CRC = E1 09
 --> FILE:  LU11    .TXT		CRC = EF BA
 --> FILE:  MAKE    .DOC		CRC = F3 FC
---> FILE:  MOUNT   .Z80		CRC = C5 F6
+--> FILE:  MOUNT   .Z80		CRC = FC BF
 --> FILE:  NSWP    .DOC		CRC = 30 0A
 --> FILE:  PROFILE .RO 		CRC = 40 4E
 --> FILE:  PROFILE .RW 		CRC = 40 39

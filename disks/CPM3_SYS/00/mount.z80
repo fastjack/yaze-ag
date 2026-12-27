@@ -13,6 +13,20 @@ cmd:			;  space for command
 	db	'mount'
 	db	0	;  end of command string
 
+; test CP/M version: CP/M 3.1 uses the @MEDIA flag (see below), under
+; CP/M 2.2 the drives must be reset after a mount/umount.
+	ld	c,12	;  get version number of CP/M
+	call	5	;  bdos call
+	ld	a,l
+	cp	30h	;  CP/M 3.x ?
+	jr	nc,cpm3	;  yes --> call y_cpm3init
+
+	ld	de,0ffffh ; all drives
+	ld	c,37	;  reset drives in case of mount/dismount etc.
+	call	5	;  bdos call
+	jp	0	;  warm boot
+
+cpm3:
 ; never necessary because the @MEDIA Falg in SCB and the MEDIA-Flag in the
 ; DPHs are used.
 ;	ld	de,0ffffh ; all drives 
@@ -35,4 +49,4 @@ cmd:			;  space for command
 jmphl:	jp	(hl)	; call y_cpm3init in yaze-ag
 
 	end
-
+

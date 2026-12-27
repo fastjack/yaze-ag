@@ -163,6 +163,6 @@
 
 - Dokumentation in English
 
-- mount.z80 : auch fuer CP/M 2.2 lauffaehig machen
+- DONE! mount.z80 : auch fuer CP/M 2.2 lauffaehig machen
 
 - DONE zsm4.5-source.ydsk in allen Makefiles ändern
